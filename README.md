@@ -14,7 +14,7 @@
 
 My personal portfolio website, built from scratch with **plain HTML, CSS and JavaScript** (no frameworks, no build step). It presents who I am, my internship, education, projects, certificates, skills and coding profiles in one fast, responsive, animated page.
 
-**Live site:** https://vamsidhar-reddy-81.github.io/Vamsidhar-Portfolio-/
+**Live site:** https://vamsidhar-reddy-81.github.io/VamsidharReddy-Portfolio/
 
 ---
 
